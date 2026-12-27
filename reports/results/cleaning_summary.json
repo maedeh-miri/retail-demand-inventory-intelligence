@@ -1,0 +1,17 @@
+{
+  "raw_rows_before_deduplication": 1067371,
+  "rows_after_exact_deduplication": 1033036,
+  "exact_duplicate_rows_removed": 34335,
+  "exact_duplicate_group_rows_before_deduplication": 67242,
+  "demand_ready_rows": 1003214,
+  "returns_adjustment_rows": 22497,
+  "non_merchandise_rows": 5978,
+  "cancelled_rows": 19104,
+  "negative_quantity_rows": 22496,
+  "zero_or_negative_price_rows": 6019,
+  "missing_customer_id_rows": 235151,
+  "date_min": "2009-12-01 07:45:00",
+  "date_max": "2011-12-09 12:50:00",
+  "demand_revenue": 19642692.150000002,
+  "demand_units": 11187774.0
+}
