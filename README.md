@@ -77,7 +77,7 @@ The recent 8-week rolling mean was selected as the champion because it was more 
 A global q95 absolute-error interval was calibrated on earlier rolling origins and evaluated on the final holdout.
 
 - Final interval coverage: 91.25%
-- Review candidates: 25
+- Review candidates: 30
 - ABC segmentation: revenue contribution
 - XYZ segmentation: historical demand variability
 - Review priorities:
@@ -100,6 +100,14 @@ Replenishment outputs are decision-support scenarios based on forecasted demand,
 - reports/output/ — generated local reports, ignored by Git
 - requirements.txt — Python dependencies
 
+## Power BI dashboard
+
+The committed dashboard contains two pages:
+
+- **Demand Overview** — total demand units, demand revenue, weekly demand trend, and top products by revenue.
+- **Forecast & Replenishment Review** — planner review queue ranked by value and uncertainty, plus rolling-origin model comparison.
+
+Open `dashboard/Retail_Demand_Forecasting_Replenishment_Review.pbip` in Power BI Desktop. The repository also includes the semantic model, PDF export, background asset, and page screenshots.
 ## Reproducibility
 
 1. Download the official UCI Online Retail II ZIP file.
@@ -129,4 +137,4 @@ Python, pandas, NumPy, scikit-learn, SQL/SQLite, Excel-compatible source data, a
 
 ## Status
 
-The data audit, cleaning pipeline, temporal evaluation, model comparison, uncertainty diagnostics, and replenishment review queue are complete. The Power BI decision dashboard is the next delivery layer.
+The data audit, cleaning pipeline, temporal evaluation, model comparison, uncertainty diagnostics, and replenishment review queue are complete. The Power BI decision dashboard is included in dashboard/ with a committed PBIP report, semantic model, PDF export, and page screenshots.
