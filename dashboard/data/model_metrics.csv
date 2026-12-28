@@ -5,3 +5,6 @@ origin,model,evaluated_rows,MAE,WAPE,sMAPE,evaluation_family
 2011-09-12,hist_gradient_boosting_recursive,240,182.2422466866538,0.5318676865665095,0.645959149015066,machine_learning
 2011-08-15,hist_gradient_boosting_recursive,240,211.4042581371778,0.673145847358108,0.7262731909826604,machine_learning
 2011-10-10,hist_gradient_boosting_recursive,240,244.48952204845384,0.5894924129399424,0.6588147646873969,machine_learning
+2011-09-12,random_forest_recursive,240,199.114217,0.581108,0.686747,machine_learning
+2011-08-15,random_forest_recursive,240,201.838882,0.642688,0.720570,machine_learning
+2011-10-10,random_forest_recursive,240,235.039466,0.566707,0.677062,machine_learning
