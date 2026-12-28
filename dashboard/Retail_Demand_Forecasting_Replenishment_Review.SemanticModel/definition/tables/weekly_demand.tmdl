@@ -1,0 +1,84 @@
+table weekly_demand
+	lineageTag: cff4d184-e897-487a-af80-c96a32f095bc
+
+	column StockCode
+		dataType: string
+		lineageTag: dac42aa9-93e4-46af-996e-93e22091d574
+		summarizeBy: none
+		sourceColumn: StockCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column week_start
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b1fdde79-d5df-404c-a5ca-5796ee15946f
+		summarizeBy: none
+		sourceColumn: week_start
+
+		variation Variation
+			isDefault
+			relationship: ee429012-4281-4d44-8faf-b85527a72705
+			defaultHierarchy: LocalDateTable_3d821604-f679-4fca-8423-bd717cdeee38.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Description
+		dataType: string
+		lineageTag: a676314e-e407-4c2a-87e8-947bf357a745
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column units
+		dataType: int64
+		formatString: 0
+		lineageTag: f6bf3d19-5402-4bff-a8ea-82a1c1173cfe
+		summarizeBy: sum
+		sourceColumn: units
+
+		annotation SummarizationSetBy = Automatic
+
+	column revenue
+		dataType: double
+		lineageTag: 3fdd10d3-1646-40f0-a917-f920185edef6
+		summarizeBy: sum
+		sourceColumn: revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column invoices
+		dataType: int64
+		formatString: 0
+		lineageTag: 22d34b8d-82d0-4210-be47-d0ca496da3dc
+		summarizeBy: sum
+		sourceColumn: invoices
+
+		annotation SummarizationSetBy = Automatic
+
+	column customers
+		dataType: int64
+		formatString: 0
+		lineageTag: 3fabccf4-6f46-478d-9c47-44bef4b68e56
+		summarizeBy: sum
+		sourceColumn: customers
+
+		annotation SummarizationSetBy = Automatic
+
+	partition weekly_demand = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\uni\ML\retail-demand-inventory-intelligence\dashboard\data\weekly_demand.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"StockCode", type text}, {"week_start", type date}, {"Description", type text}, {"units", Int64.Type}, {"revenue", type number}, {"invoices", Int64.Type}, {"customers", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

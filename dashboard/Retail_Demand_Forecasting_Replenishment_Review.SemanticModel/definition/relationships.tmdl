@@ -1,0 +1,10 @@
+relationship 0f369a4c-e85a-4ca6-b172-9982d048c1ca
+	joinOnDateBehavior: datePartOnly
+	fromColumn: model_metrics.origin
+	toColumn: LocalDateTable_af16b632-a5fd-4cd9-b2f9-c62c0591d783.Date
+
+relationship ee429012-4281-4d44-8faf-b85527a72705
+	joinOnDateBehavior: datePartOnly
+	fromColumn: weekly_demand.week_start
+	toColumn: LocalDateTable_3d821604-f679-4fca-8423-bd717cdeee38.Date
+

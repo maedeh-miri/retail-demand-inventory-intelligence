@@ -1,0 +1,86 @@
+table model_metrics
+	lineageTag: 452770d5-b0ea-4fac-9c49-d7abd4bed04a
+
+	column origin
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 20496c61-299b-4a13-bd37-5368f8966c4f
+		summarizeBy: none
+		sourceColumn: origin
+
+		variation Variation
+			isDefault
+			relationship: 0f369a4c-e85a-4ca6-b172-9982d048c1ca
+			defaultHierarchy: LocalDateTable_af16b632-a5fd-4cd9-b2f9-c62c0591d783.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column model
+		dataType: string
+		lineageTag: f3a9472c-3ec3-4a5c-9293-0f7f575de5a7
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column evaluated_rows
+		dataType: int64
+		formatString: 0
+		lineageTag: 6cc77e4f-5037-4d87-a9e1-e3cb41dfb950
+		summarizeBy: sum
+		sourceColumn: evaluated_rows
+
+		annotation SummarizationSetBy = Automatic
+
+	column MAE
+		dataType: double
+		lineageTag: 9d002b7a-4d3a-45dd-be1d-da186b527429
+		summarizeBy: sum
+		sourceColumn: MAE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column WAPE
+		dataType: double
+		lineageTag: e6deae84-21ee-4b64-9479-9f5defb38b2c
+		summarizeBy: sum
+		sourceColumn: WAPE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column sMAPE
+		dataType: double
+		lineageTag: 9ab3d5fb-3921-4e19-ad2c-77bff524d62d
+		summarizeBy: sum
+		sourceColumn: sMAPE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column evaluation_family
+		dataType: string
+		lineageTag: 54df3cc3-78c5-464b-b90d-8550567f55a8
+		summarizeBy: none
+		sourceColumn: evaluation_family
+
+		annotation SummarizationSetBy = Automatic
+
+	partition model_metrics = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\uni\ML\retail-demand-inventory-intelligence\dashboard\data\model_metrics.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"origin", type date}, {"model", type text}, {"evaluated_rows", Int64.Type}, {"MAE", type number}, {"WAPE", type number}, {"sMAPE", type number}, {"evaluation_family", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

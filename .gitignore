@@ -7,3 +7,12 @@ reports/output/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+dashboard/New folder/
+dashboard/*_BACKUP*/
+dashboard/*_BAD*/
+dashboard/*Styled*.zip
+dashboard/*SafeStyled*.zip
+dashboard/*FinalStyled*.zip
+dashboard/*.pbix
+dashboard/**/.pbi/

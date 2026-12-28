@@ -1,0 +1,89 @@
+table sku_summary
+	lineageTag: cdf101fe-0e79-4bf2-bc26-b589398ba32d
+
+	column StockCode
+		dataType: string
+		lineageTag: 0782c849-c565-4114-8319-d22cb8e4ed85
+		summarizeBy: none
+		sourceColumn: StockCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: e96d97ba-297f-4e78-8e7e-be776a728637
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column active_weeks
+		dataType: int64
+		formatString: 0
+		lineageTag: 35fdaaea-f0b5-493b-b2c0-1f77db97bad0
+		summarizeBy: sum
+		sourceColumn: active_weeks
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_units
+		dataType: int64
+		formatString: 0
+		lineageTag: fa893616-eb2f-437c-b0a9-bf8382a89b82
+		summarizeBy: sum
+		sourceColumn: total_units
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_revenue
+		dataType: double
+		lineageTag: 8dc16f01-3f2a-4ebd-a608-80a1c9dbd751
+		summarizeBy: sum
+		sourceColumn: total_revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column mean_weekly_units
+		dataType: double
+		lineageTag: 810bff0b-81ed-4c84-9034-7cf9996943a1
+		summarizeBy: sum
+		sourceColumn: mean_weekly_units
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column std_weekly_units
+		dataType: double
+		lineageTag: f3aa6947-44a4-4681-9287-0d742a221c36
+		summarizeBy: sum
+		sourceColumn: std_weekly_units
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cv_units
+		dataType: double
+		lineageTag: b72c15bc-a566-4be3-8678-a2af3b268971
+		summarizeBy: sum
+		sourceColumn: cv_units
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition sku_summary = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\uni\ML\retail-demand-inventory-intelligence\dashboard\data\sku_summary.csv"),[Delimiter=",", Columns=8, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"StockCode", type text}, {"description", type text}, {"active_weeks", Int64.Type}, {"total_units", Int64.Type}, {"total_revenue", type number}, {"mean_weekly_units", type number}, {"std_weekly_units", type number}, {"cv_units", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

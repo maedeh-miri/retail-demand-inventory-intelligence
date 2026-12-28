@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Retail_Demand_Forecasting_Replenishment_Review"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9251c8a5-3c79-4f0d-98ca-84fd39728417"
+  }
+}

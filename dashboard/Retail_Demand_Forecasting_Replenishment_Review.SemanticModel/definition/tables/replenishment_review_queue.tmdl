@@ -1,0 +1,217 @@
+table replenishment_review_queue
+	lineageTag: aa5180a6-dbf9-47a2-ae01-31a1372dfb4d
+
+	column StockCode
+		dataType: string
+		lineageTag: e3622b35-205d-40c3-8c9b-bd0ede2a1bc8
+		summarizeBy: none
+		sourceColumn: StockCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column forecast_units_8w
+		dataType: int64
+		formatString: 0
+		lineageTag: d6e1a160-eef5-40c8-82e7-bbd822536c89
+		summarizeBy: sum
+		sourceColumn: forecast_units_8w
+
+		annotation SummarizationSetBy = Automatic
+
+	column actual_units_8w
+		dataType: int64
+		formatString: 0
+		lineageTag: cc3a5a87-ccd7-4322-879c-84f6e5e9fedd
+		summarizeBy: sum
+		sourceColumn: actual_units_8w
+
+		annotation SummarizationSetBy = Automatic
+
+	column lower_units_8w
+		dataType: double
+		lineageTag: 5845d65f-0acb-44f3-b380-ff1eb5d9dd2e
+		summarizeBy: sum
+		sourceColumn: lower_units_8w
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column upper_units_8w
+		dataType: double
+		lineageTag: c6e20eea-d0c9-402f-9fea-5749fe4916b8
+		summarizeBy: sum
+		sourceColumn: upper_units_8w
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column covered_weeks
+		dataType: int64
+		formatString: 0
+		lineageTag: 97a5541f-53f3-4075-ba65-52a8b775a9e0
+		summarizeBy: sum
+		sourceColumn: covered_weeks
+
+		annotation SummarizationSetBy = Automatic
+
+	column interval_width_units
+		dataType: double
+		lineageTag: 39a99f46-bcf6-46d9-8519-cb50d71e9125
+		summarizeBy: sum
+		sourceColumn: interval_width_units
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column avg_unit_price
+		dataType: double
+		lineageTag: c50050f3-7220-4ccd-a0bd-8783733b53ad
+		summarizeBy: sum
+		sourceColumn: avg_unit_price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column description
+		dataType: string
+		lineageTag: e038a764-f98b-4e38-b626-ea2069aee5de
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_revenue
+		dataType: double
+		lineageTag: 978e86bd-64a5-468f-9999-49847e4c999a
+		summarizeBy: sum
+		sourceColumn: total_revenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column cv_units
+		dataType: double
+		lineageTag: f5073914-4387-4c22-b6ac-ec9909a2943d
+		summarizeBy: sum
+		sourceColumn: cv_units
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column active_weeks
+		dataType: int64
+		formatString: 0
+		lineageTag: fcdbccbc-e6a6-4db3-83cd-178dc22588ca
+		summarizeBy: sum
+		sourceColumn: active_weeks
+
+		annotation SummarizationSetBy = Automatic
+
+	column forecast_value_proxy
+		dataType: double
+		lineageTag: cb129b8a-465e-491a-a081-229091aa576b
+		summarizeBy: sum
+		sourceColumn: forecast_value_proxy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column interval_width_value_proxy
+		dataType: double
+		lineageTag: 88ad8dc0-d661-4beb-9c4d-281623c23fda
+		summarizeBy: sum
+		sourceColumn: interval_width_value_proxy
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ABC
+		dataType: string
+		lineageTag: 65cc4ce3-8e0a-450f-9e11-d0220e7195ea
+		summarizeBy: none
+		sourceColumn: ABC
+
+		annotation SummarizationSetBy = Automatic
+
+	column XYZ
+		dataType: string
+		lineageTag: 30dad0d6-a102-4c68-add7-5e1e4ca4483b
+		summarizeBy: none
+		sourceColumn: XYZ
+
+		annotation SummarizationSetBy = Automatic
+
+	column review_candidate
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 0583a4d6-8751-486c-bf73-94eb76774ad2
+		summarizeBy: none
+		sourceColumn: review_candidate
+
+		annotation SummarizationSetBy = Automatic
+
+	column review_reason
+		dataType: string
+		lineageTag: 9834e92d-7b98-42e9-950a-7403723b8b57
+		summarizeBy: none
+		sourceColumn: review_reason
+
+		annotation SummarizationSetBy = Automatic
+
+	column review_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: d73beb07-6340-4da9-bba6-8ab7b805f9bf
+		summarizeBy: sum
+		sourceColumn: review_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column relative_interval_width
+		dataType: double
+		lineageTag: 9108f34d-54ab-4c8c-a2ff-a6d3eb554076
+		summarizeBy: sum
+		sourceColumn: relative_interval_width
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column value_priority_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 0cfc6e56-b85a-4d04-8004-cb188a49d3c1
+		summarizeBy: sum
+		sourceColumn: value_priority_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	column uncertainty_priority_rank
+		dataType: int64
+		formatString: 0
+		lineageTag: 0792bed1-608f-49d0-ac5a-c4f180e5dfaa
+		summarizeBy: sum
+		sourceColumn: uncertainty_priority_rank
+
+		annotation SummarizationSetBy = Automatic
+
+	partition replenishment_review_queue = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("D:\uni\ML\retail-demand-inventory-intelligence\dashboard\data\replenishment_review_queue.csv"),[Delimiter=",", Columns=22, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"StockCode", type text}, {"forecast_units_8w", Int64.Type}, {"actual_units_8w", Int64.Type}, {"lower_units_8w", type number}, {"upper_units_8w", type number}, {"covered_weeks", Int64.Type}, {"interval_width_units", type number}, {"avg_unit_price", type number}, {"description", type text}, {"total_revenue", type number}, {"cv_units", type number}, {"active_weeks", Int64.Type}, {"forecast_value_proxy", type number}, {"interval_width_value_proxy", type number}, {"ABC", type text}, {"XYZ", type text}, {"review_candidate", type logical}, {"review_reason", type text}, {"review_rank", Int64.Type}, {"relative_interval_width", type number}, {"value_priority_rank", Int64.Type}, {"uncertainty_priority_rank", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

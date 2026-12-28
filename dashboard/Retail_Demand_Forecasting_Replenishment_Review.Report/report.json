@@ -1,0 +1,182 @@
+{
+  "config": "{\"version\":\"5.61\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.61\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"linguisticSchemaSyncVersion\":2,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true,\"useEnhancedTooltips\":true},\"objects\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "Retail_Light_Control_Tower_Bac10640316945071893.png",
+            "path": "Retail_Light_Control_Tower_Bac10640316945071893.png",
+            "type": 100
+          },
+          {
+            "name": "Retail_Light_Control_Tower_Bac13547260796590532.png",
+            "path": "Retail_Light_Control_Tower_Bac13547260796590532.png",
+            "type": 100
+          },
+          {
+            "name": "Retail_Light_Control_Tower_Bac49383543265954255.png",
+            "path": "Retail_Light_Control_Tower_Bac49383543265954255.png",
+            "type": 100
+          },
+          {
+            "name": "Retail_Light_Control_Tower_Background.png",
+            "path": "Retail_Light_Control_Tower_Background.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Retail_Light_Control_Tower_Background.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Retail_Light_Control_Tower_Bac49383543265954255.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"outspace\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Retail_Light_Control_Tower_Background.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Retail_Light_Control_Tower_Bac13547260796590532.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}}}}]}}",
+      "displayName": "Forecast & Review Queue",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "09c51a356ab689e570e8",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"0a7c043f3d5c01050ac4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24.316109422492403,\"y\":102.12765957446808,\"z\":3000,\"width\":289.84802431610944,\"height\":133.25227963525836,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(replenishment_review_queue.review_rank)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"replenishment_review_queue\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"review_rank\"}},\"Function\":5},\"Name\":\"Sum(replenishment_review_queue.review_rank)\",\"NativeReferenceName\":\"Count of review_rank\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"review_rank\"}},\"Function\":5}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Review Candidates'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 133.25,
+          "width": 289.85,
+          "x": 24.32,
+          "y": 102.13,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"216e0cd296c30ba9b14e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":245,\"z\":0,\"width\":875,\"height\":445,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(replenishment_review_queue.review_rank)\"},{\"queryRef\":\"replenishment_review_queue.StockCode\"},{\"queryRef\":\"replenishment_review_queue.description\"},{\"queryRef\":\"replenishment_review_queue.ABC\"},{\"queryRef\":\"replenishment_review_queue.XYZ\"},{\"queryRef\":\"Sum(replenishment_review_queue.forecast_units_8w)\"},{\"queryRef\":\"Sum(replenishment_review_queue.forecast_value_proxy)\"},{\"queryRef\":\"Sum(replenishment_review_queue.relative_interval_width)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"replenishment_review_queue\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"review_rank\"},\"Name\":\"Sum(replenishment_review_queue.review_rank)\",\"NativeReferenceName\":\"review_rank\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"StockCode\"},\"Name\":\"replenishment_review_queue.StockCode\",\"NativeReferenceName\":\"StockCode\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"description\"},\"Name\":\"replenishment_review_queue.description\",\"NativeReferenceName\":\"description\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"ABC\"},\"Name\":\"replenishment_review_queue.ABC\",\"NativeReferenceName\":\"ABC\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"XYZ\"},\"Name\":\"replenishment_review_queue.XYZ\",\"NativeReferenceName\":\"XYZ\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"forecast_units_8w\"},\"Name\":\"Sum(replenishment_review_queue.forecast_units_8w)\",\"NativeReferenceName\":\"forecast_units_8w\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"forecast_value_proxy\"},\"Name\":\"Sum(replenishment_review_queue.forecast_value_proxy)\",\"NativeReferenceName\":\"forecast_value_proxy\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"relative_interval_width\"},\"Name\":\"Sum(replenishment_review_queue.relative_interval_width)\",\"NativeReferenceName\":\"relative_interval_width\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"review_rank\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"values\":[{\"properties\":{\"backColor\":{\"solid\":{\"color\":{\"expr\":{\"FillRule\":{\"Input\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"replenishment_review_queue\"}},\"Property\":\"relative_interval_width\"}},\"Function\":0}},\"FillRule\":{\"linearGradient2\":{\"min\":{\"color\":{\"Literal\":{\"Value\":\"'#72F148'\"}}},\"max\":{\"color\":{\"Literal\":{\"Value\":\"'#E30606'\"}}},\"nullColoringStrategy\":{\"strategy\":{\"Literal\":{\"Value\":\"'asZero'\"}}}}}}}}}}},\"selector\":{\"data\":[{\"dataViewWildcard\":{\"matchingOption\":1}}],\"metadata\":\"Sum(replenishment_review_queue.relative_interval_width)\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Planner Review Queue | Value + Uncertainty'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 445.00,
+          "width": 875.00,
+          "x": 24.00,
+          "y": 245.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"41d46ae7ca22550171b5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":610.2770780856423,\"y\":102.46851385390427,\"z\":5000,\"width\":288.36272040302265,\"height\":133.29974811083122,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(replenishment_review_queue.relative_interval_width)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"replenishment_review_queue\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"relative_interval_width\"}},\"Function\":4},\"Name\":\"Sum(replenishment_review_queue.relative_interval_width)\",\"NativeReferenceName\":\"Max of relative_interval_width\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"relative_interval_width\"}},\"Function\":4}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Highest Relative Uncertainty'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 133.30,
+          "width": 288.36,
+          "x": 610.28,
+          "y": 102.47,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"9c885d7ab2d7160191d7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":329.16876574307304,\"y\":102.46851385390427,\"z\":4000,\"width\":263.87909319899245,\"height\":133.29974811083122,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(replenishment_review_queue.forecast_value_proxy)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"replenishment_review_queue\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"forecast_value_proxy\"}},\"Function\":0},\"Name\":\"Sum(replenishment_review_queue.forecast_value_proxy)\",\"NativeReferenceName\":\"Sum of forecast_value_proxy\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"forecast_value_proxy\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Forecast Value Proxy'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 133.30,
+          "width": 263.88,
+          "x": 329.17,
+          "y": 102.47,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"a0efa31d5a09e46bb918\",\"layouts\":[{\"id\":0,\"position\":{\"x\":930.8206686930091,\"y\":135.19756838905775,\"z\":6000,\"width\":325.83586626139817,\"height\":555.3799392097264,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"model_metrics.model\",\"active\":true}],\"Y\":[{\"queryRef\":\"Avg(model_metrics.MAE)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"m\",\"Entity\":\"model_metrics\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"model\"},\"Name\":\"model_metrics.model\",\"NativeReferenceName\":\"model\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"MAE\"}},\"Function\":1},\"Name\":\"Avg(model_metrics.MAE)\",\"NativeReferenceName\":\"Average of MAE\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"m\"}},\"Property\":\"MAE\"}},\"Function\":1}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7C3AED'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Model Comparison | Rolling MAE'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 555.38,
+          "width": 325.84,
+          "x": 930.82,
+          "y": 135.20,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"retail_light_header_FORE\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":10,\"z\":1000,\"width\":1232,\"height\":70,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"FORECAST & REPLENISHMENT REVIEW\",\"textStyle\":{\"fontSize\":\"23pt\",\"fontWeight\":\"bold\",\"color\":\"#FFFFFF\"}}]},{\"textRuns\":[{\"value\":\"02 / DECISION SUPPORT   |   Value + uncertainty for planner review\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#E6E2F3\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#24213A'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#24213A'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 70.00,
+          "width": 1232.00,
+          "x": 24.00,
+          "y": 10.00,
+          "z": 1000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Retail_Light_Control_Tower_Background.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Retail_Light_Control_Tower_Background.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Fit'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"outspace\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'Retail_Light_Control_Tower_Background.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"Retail_Light_Control_Tower_Bac10640316945071893.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Normal'\"}}}}}}}]}}",
+      "displayName": "Demand Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "24c26641dd82785906c7",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"7d2e309ac7a5ce601b8e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":650.6990881458967,\"y\":110.15197568389058,\"z\":0,\"width\":357.93313069908817,\"height\":151.73252279635258,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(weekly_demand.units)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"w\",\"Entity\":\"weekly_demand\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"w\"}},\"Property\":\"units\"}},\"Function\":0},\"Name\":\"Sum(weekly_demand.units)\",\"NativeReferenceName\":\"Sum of units\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"w\"}},\"Property\":\"units\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Demand Units'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 151.73,
+          "width": 357.93,
+          "x": 650.70,
+          "y": 110.15,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"7e72fd40b278943d0048\",\"layouts\":[{\"id\":0,\"position\":{\"x\":25.288753799392097,\"y\":110.15197568389058,\"z\":2000,\"width\":300.5471124620061,\"height\":149.7872340425532,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(weekly_demand.revenue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"w\",\"Entity\":\"weekly_demand\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"w\"}},\"Property\":\"revenue\"}},\"Function\":0},\"Name\":\"Sum(weekly_demand.revenue)\",\"NativeReferenceName\":\"Sum of revenue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"w\"}},\"Property\":\"revenue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Total Demand Revenue'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 149.79,
+          "width": 300.55,
+          "x": 25.29,
+          "y": 110.15,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"a2ad26602ecbcd6629d7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24.483627204030224,\"y\":270.22670025188916,\"z\":4000,\"width\":1231.4357682619645,\"height\":203.1234256926952,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Y\":[{\"queryRef\":\"Sum(weekly_demand.units)\"}],\"Category\":[{\"queryRef\":\"weekly_demand.week_start\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"w\",\"Entity\":\"weekly_demand\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"w\"}},\"Property\":\"units\"}},\"Function\":0},\"Name\":\"Sum(weekly_demand.units)\",\"NativeReferenceName\":\"Sum of units\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"w\"}},\"Property\":\"week_start\"},\"Name\":\"weekly_demand.week_start\",\"NativeReferenceName\":\"week_start\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"w\"}},\"Property\":\"week_start\"}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#7C3AED'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Weekly Demand Trend'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 203.12,
+          "width": 1231.44,
+          "x": 24.48,
+          "y": 270.23,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"af880c5f95c86a322992\",\"layouts\":[{\"id\":0,\"position\":{\"x\":340.4255319148936,\"y\":110.15197568389058,\"z\":3000,\"width\":299.5744680851064,\"height\":151.73252279635258,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"cardVisual\",\"projections\":{\"Data\":[{\"queryRef\":\"Sum(replenishment_review_queue.review_rank)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"r\",\"Entity\":\"replenishment_review_queue\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"review_rank\"}},\"Function\":5},\"Name\":\"Sum(replenishment_review_queue.review_rank)\",\"NativeReferenceName\":\"Count of review_rank\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"r\"}},\"Property\":\"review_rank\"}},\"Function\":5}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Products for Planner Review'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 151.73,
+          "width": 299.57,
+          "x": 340.43,
+          "y": 110.15,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"fb28aff36b2799b67c1b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":25.3904282115869,\"y\":480.60453400503775,\"z\":5000,\"width\":1231.4357682619645,\"height\":202.21662468513853,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"sku_summary.description\",\"active\":true}],\"Y\":[{\"queryRef\":\"Sum(sku_summary.total_revenue)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"sku_summary\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"description\"},\"Name\":\"sku_summary.description\",\"NativeReferenceName\":\"description\"},{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"total_revenue\"}},\"Function\":0},\"Name\":\"Sum(sku_summary.total_revenue)\",\"NativeReferenceName\":\"Sum of total_revenue\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"total_revenue\"}},\"Function\":0}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"defaultColor\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FF6B57'\"}}}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top Products by Revenue'\"}}}}}],\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#FFFFFF'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#D9D5E8'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 202.22,
+          "width": 1231.44,
+          "x": 25.39,
+          "y": 480.60,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"retail_light_header_RETA\",\"layouts\":[{\"id\":0,\"position\":{\"x\":24,\"y\":10,\"z\":1000,\"width\":1232,\"height\":70,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"RETAIL DEMAND INTELLIGENCE\",\"textStyle\":{\"fontSize\":\"23pt\",\"fontWeight\":\"bold\",\"color\":\"#FFFFFF\"}}]},{\"textRuns\":[{\"value\":\"01 / DEMAND OVERVIEW   |   Weekly demand, product value, and planner focus\",\"textStyle\":{\"fontSize\":\"10pt\",\"fontWeight\":\"normal\",\"color\":\"#E6E2F3\"}}]}]}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#24213A'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}],\"border\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"color\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#24213A'\"}}}}}}}]}}}",
+          "filters": "[]",
+          "height": 70.00,
+          "width": 1232.00,
+          "x": 24.00,
+          "y": 10.00,
+          "z": 1000.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}

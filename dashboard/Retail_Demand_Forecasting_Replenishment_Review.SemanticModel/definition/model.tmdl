@@ -1,0 +1,26 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["model_metrics","replenishment_review_queue","sku_summary","weekly_demand"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBIDesktopVersion = 2.140.1577.0 (25.02)+00af0910c5ca19a229c472b0dfc17a2c488f6b0a
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table model_metrics
+ref table DateTableTemplate_a640975a-194c-4b4a-91fa-e14b2fdf82b7
+ref table LocalDateTable_af16b632-a5fd-4cd9-b2f9-c62c0591d783
+ref table replenishment_review_queue
+ref table sku_summary
+ref table weekly_demand
+ref table LocalDateTable_3d821604-f679-4fca-8423-bd717cdeee38
+
+ref cultureInfo en-US
+
