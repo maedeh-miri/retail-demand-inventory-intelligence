@@ -108,6 +108,15 @@ The committed dashboard contains two pages:
 - **Forecast & Replenishment Review** — planner review queue ranked by value and uncertainty, plus rolling-origin model comparison.
 
 Open `dashboard/Retail_Demand_Forecasting_Replenishment_Review.pbip` in Power BI Desktop. The repository also includes the semantic model, PDF export, background asset, and page screenshots.
+## Dashboard preview
+
+### Demand Overview
+
+![Demand Overview](dashboard/market_overview.png)
+
+### Forecast & Replenishment Review
+
+![Forecast & Replenishment Review](dashboard/forecast_review_queue.png)
 ## Reproducibility
 
 1. Download the official UCI Online Retail II ZIP file.
